@@ -12,6 +12,7 @@ applyTo: "**"
 cd <RI_WORKSPACE>/ri-event-log
 cd <RI_WORKSPACE>/ri-sandbox
 cd <RI_WORKSPACE>/ri-guardrails
+cd <RI_WORKSPACE>/rb-app
 cd <RI_WORKSPACE>/.github
 ```
 
